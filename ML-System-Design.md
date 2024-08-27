@@ -16,4 +16,4 @@
 - Middle+ python
 - Основы статистики
 
-👉 [Репозиторий курса]() 👈
+👉 [Репозиторий курса](https://github.com/AI-Talent-Hub/ML-System-Design/tree/main) 👈
