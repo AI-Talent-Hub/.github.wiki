@@ -4,5 +4,5 @@
 
 | Название | Сложность |
 |---	|---	|
-| [ML System Design]() | Hard |
+| [ML System Design](https://github.com/AI-Talent-Hub/.github/wiki/ML-System-Design) | Hard |
 | [Основы NLP]() | Easy |
